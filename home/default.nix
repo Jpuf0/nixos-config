@@ -30,6 +30,7 @@
     (import ./modules/programs/atuin.nix)
     (import ./modules/programs/gammastep.nix)
     (import ./modules/programs/wayvnc.nix)
+    (import ./modules/programs/nid.nix)
   ];
 
   homeImports = {
