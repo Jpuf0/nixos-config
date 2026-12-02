@@ -31,6 +31,7 @@
     };
 
     packages = with pkgs; [
+      corefonts
       inter
       noto-fonts
       nerd-fonts.jetbrains-mono
