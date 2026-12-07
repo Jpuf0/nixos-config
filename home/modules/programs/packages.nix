@@ -197,12 +197,15 @@ in {
     #   cudaSupport = true;
     #   cudaPackages = pkgs.cudaPackages;
     # })
+    devin-desktop
+    devin-cli
 
     # Local LLM Stuff
     llmfit
     llmserve
-    # gollama
-    # lmstudio
+    (llama-cpp.override { cudaSupport = true; })
+    gollama
+    lmstudio
 
     # nur.repos.lonerOrz.fluxer
     waypipe
