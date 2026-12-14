@@ -6,7 +6,6 @@
       # (import ./overlays.nix)
       nur.overlays.default
       nix-alien.overlays.default
-      millennium.overlays.default
       # claude-code.overlays.default
       claude-desktop.overlays.default
 
