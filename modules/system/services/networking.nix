@@ -49,7 +49,7 @@
       interfaces = {
         ap0.allowedUDPPorts = [67 53 5355];
         wlan0.allowedUDPPorts = [67 53 5355];
-        tailscale0.allowedTCPPorts = [5900 11434];
+        tailscale0.allowedTCPPorts = [5900 11434 80 443];
       };
     };
 
