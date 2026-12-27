@@ -13,6 +13,7 @@
       "https://nix-gaming.cachix.org"
       "https://cache.numtide.com"
       "https://noctalia.cachix.org"
+      "https://circus.home.jpuf.xyz/nix-cache"
     ];
 
     trusted-public-keys = [
@@ -25,6 +26,7 @@
       "nix-gaming.cachix.org-1:nbjlureqMbRAxR1gJ/f3hxemL9svXaZF/Ees8vCUUs4="
       "niks3.numtide.com-1:DTx8wZduET09hRmMtKdQDxNNthLQETkc/yaX7M4qK0g="
       "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
+      "circus.home.jpuf.xyz-1:UWRid0qBvh1yxfKhRP62BBsEukvn3v+5f9xUFSAFsWM="
     ];
   };
 }
