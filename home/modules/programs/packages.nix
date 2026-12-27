@@ -7,7 +7,7 @@
 
   # self_pkgs = inputs.self.packages.${system};
   llm-agents = inputs.llm-agents.packages.${system};
-  amethyst = inputs.amethyst.packages.${system}.default;
+  # amethyst = inputs.amethyst.packages.${system}.default;
 in {
   home.packages = with pkgs; [
     bitwise # cli tool for bit / hex manipulation
@@ -138,7 +138,7 @@ in {
     dmenu
     nix-alien
     hyprpicker
-    gifski
+    # gifski
     mangohud
     # mangojuice
     gale
@@ -162,10 +162,10 @@ in {
     # clamav
     qFlipper
 
-    amethyst
+    # amethyst
 
-    gpauth
-    gpclient
+    # gpauth
+    # gpclient
 
     distrobox
     distrobox-tui

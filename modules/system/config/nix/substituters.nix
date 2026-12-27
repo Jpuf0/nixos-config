@@ -4,7 +4,7 @@
     connect-timeout = 5;
     fallback = true;
     substituters = [
-      "https://cache.home.jpuf.xyz/main"
+      # "https://cache.home.jpuf.xyz/main"
       "https://cache.nixos.org/"
       "https://cache.nixos-cuda.org"
       "https://ezkea.cachix.org"
@@ -17,7 +17,7 @@
     ];
 
     trusted-public-keys = [
-      "main:gdq3cverwgZag8+ixPIepiSE1jrwm5f7FPTWm2njkT8="
+      # "main:gdq3cverwgZag8+ixPIepiSE1jrwm5f7FPTWm2njkT8="
       "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY="
       "cache.nixos-cuda.org:74DUi4Ye579gUqzH4ziL9IyiJBlDpMRn9MBN8oNan9M="
       "ezkea.cachix.org-1:ioBmUbJTZIKsHmWWXPe1FSFbeVe+afhfgqgTSNd34eI="
